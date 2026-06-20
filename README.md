@@ -173,25 +173,24 @@ MOT17 Frames + YOLOv8n Pre-computed Detections (det.txt)
 
 | Metric | KALMAN-YOLO | DiffMOT-main | BoTSORT + FastReID | Winner |
 |--------|:-----------:|:------------:|:-------------------:|:------:|
-| **HOTA** ↑ | 42.025 | 33.615 | **43.609** | BoTSORT + FastReID |
-| **DetA** ↑ | 38.601 | 39.435 | **40.108** | BoTSORT + FastReID |
-| **AssA** ↑ | 46.196 | 29.071 | **47.920** | BoTSORT + FastReID |
-| **LocA** ↑ | **83.114** | 82.462 | 82.448 | KALMAN-YOLO |
-| **MOTA** ↑ | **42.424** | 40.900 | 40.828 | KALMAN-YOLO |
-| **MOTP** ↑ | **81.178** | 80.611 | 80.531 | KALMAN-YOLO |
-| **IDF1** ↑ | 50.708 | 37.738 | **52.656** | BoTSORT + FastReID |
+| **HOTA** ↑ | 42.03 | 33.62 | **43.61** | BoTSORT + FastReID |
+| **DetA** ↑ | 38.60 | 39.44 | **40.11** | BoTSORT + FastReID |
+| **AssA** ↑ | 46.20 | 29.07 | **47.92** | BoTSORT + FastReID |
+| **LocA** ↑ | **83.11** | 82.46 | 82.45 | KALMAN-YOLO |
+| **MOTA** ↑ | **42.42** | 40.90 | 40.83 | KALMAN-YOLO |
+| **MOTP** ↑ | **81.18** | 80.61 | 80.53 | KALMAN-YOLO |
+| **IDF1** ↑ | 50.71 | 37.74 | **52.66** | BoTSORT + FastReID |
 
 ### Key Observations
 
-- **BoTSORT + FastReID** achieves the highest HOTA (43.609), DetA (40.108), AssA (47.920), and IDF1 (52.656), demonstrating superior detection and association quality through FastReID SBS-S50 (ResNeSt50) ReID embeddings.
-- **KALMAN-YOLO** maintains excellent localization (LocA: 83.114), detection accuracy (MOTA: 42.424), and pose tracking (MOTP: 81.178) as a strong classical baseline.
-- **DiffMOT** shows balanced performance with respectable DetA (39.435) but lags in association (AssA: 29.071) and identity metrics (IDF1: 37.738), as diffusion-based motion prediction does not compensate for weaker ReID features.
+- **BoTSORT + FastReID** achieves the highest HOTA (43.61), DetA (40.11), AssA (47.92), and IDF1 (52.66), demonstrating superior detection and association quality through FastReID SBS-S50 (ResNeSt50) ReID embeddings.
+- **KALMAN-YOLO** maintains excellent localization (LocA: 83.11), detection accuracy (MOTA: 42.42), and pose tracking (MOTP: 81.18) as a strong classical baseline.
+- **DiffMOT** shows balanced performance with respectable DetA (39.44) but lags in association (AssA: 29.07) and identity metrics (IDF1: 37.74), as diffusion-based motion prediction does not compensate for weaker ReID features.
 - **FastReID SBS-S50 (ResNeSt50)**-powered BoTSORT significantly outperforms diffusion and Kalman-only approaches on association, identity, and overall tracking quality, confirming that stronger ReID embeddings are critical for MOT17 identity tracking.
 - The results show that appearance-based association (BoTSORT + FastReID) excels at HOTA and IDF1, while classical Kalman filtering maintains superior localization accuracy.
 
 ---
-
-### HOTA Alpha Curves
+### Per-Sequence graphs
 
 **Kalman + YOLOv8n**
 
@@ -204,7 +203,6 @@ MOT17 Frames + YOLOv8n Pre-computed Detections (det.txt)
 **BoTSORT + FastReID SBS-S50**
 
 ![BoTSORT HOTA curve](BOTSORT-FASTREID/BOTSORT-OUTPUT/track_results/pedestrian_plot.png)
-
 ---
 
 ## Output File Locations
