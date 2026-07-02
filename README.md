@@ -23,19 +23,13 @@ Complete local directory structure. Files/folders marked "# not pushed due to si
 VIDEOTRACKING/
 ├── .git/
 ├── .gitignore
-├── README.md
-├── PROJECT_STRUCTURE.md
-├── TRACKING_RESULTS_LOCATIONS.md
-├── botsort.csv                                         # not pushed due to size
-├── diffmot.csv                                         # not pushed due to size
-├── kf.csv                                              # not pushed due to size
-│
+├── README.md│
 ├── BOTSORT-FASTREID/                                   # BoTSORT + FastReID SBS-S50 pipeline
 │   ├── botsort_mot.py                                  # Main tracking script
 │   ├── eval_only.py                                    # TrackEval evaluation helper
 │   ├── TRACKING.txt
-│   ├── BoT-SORT/                                       # cloned repo — not pushed
-│   ├── TrackEval/                                      # cloned repo — not pushed
+│   ├── BoT-SORT/                                       # cloned repo
+│   ├── TrackEval/                                      # cloned repo 
 │   └── BOTSORT-OUTPUT/
 │       └── track_results/
 │           ├── pedestrian_plot.pdf
@@ -45,7 +39,7 @@ VIDEOTRACKING/
 │   ├── yolomot.py                                      # Main tracking script
 │   ├── yoloeval.py                                     # TrackEval evaluation wrapper
 │   ├── requirements.txt
-│   ├── TrackEval/                                      # cloned repo — not pushed
+│   ├── TrackEval/                                      # cloned repo 
 │   └── yolokfoutputs/
 │       ├── TRACKING.txt
 │       └── track_results/
@@ -60,7 +54,7 @@ VIDEOTRACKING/
     ├── createdetfor4.py
     ├── CODEFILE.ipynb
     ├── requirement.txt
-    ├── TrackEval/                                      # cloned repo — not pushed
+    ├── TrackEval/                                      # cloned repo 
     └── outputs/
         └── mot17/
             └── diffmot/
