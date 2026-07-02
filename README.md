@@ -23,7 +23,8 @@ Complete local directory structure. Files/folders marked "# not pushed due to si
 VIDEOTRACKING/
 ├── .git/
 ├── .gitignore
-├── README.md│
+├── README.md
+│
 ├── BOTSORT-FASTREID/                                   # BoTSORT + FastReID SBS-S50 pipeline
 │   ├── botsort_mot.py                                  # Main tracking script
 │   ├── eval_only.py                                    # TrackEval evaluation helper
