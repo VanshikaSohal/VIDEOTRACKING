@@ -17,95 +17,56 @@ A comparative study of **classical**, **diffusion-based**, and **appearance-base
 
 ## Repository Structure
 
-Only files tracked in Git are shown below. Datasets (images, gt), model weights, cloned libraries, and cache are git-ignored.
+Complete local directory structure. Files/folders marked "# not pushed due to size" are git-ignored for storage reasons. Cloned library repos are shown at the top-level folder only.
 
 ```
 VIDEOTRACKING/
+├── .git/
+├── .gitignore
 ├── README.md
+├── PROJECT_STRUCTURE.md
+├── TRACKING_RESULTS_LOCATIONS.md
+├── botsort.csv                                         # not pushed due to size
+├── diffmot.csv                                         # not pushed due to size
+├── kf.csv                                              # not pushed due to size
 │
-├── BOTSORT-FASTREID/                   # BoTSORT + FastReID SBS-S50 pipeline
-│   ├── botsort_mot.py                  # Main tracking script
-│   ├── eval_only.py                    # TrackEval evaluation helper
-│   └── BOTSORT-OUTPUT/                 # Tracking outputs 
+├── BOTSORT-FASTREID/                                   # BoTSORT + FastReID SBS-S50 pipeline
+│   ├── botsort_mot.py                                  # Main tracking script
+│   ├── eval_only.py                                    # TrackEval evaluation helper
+│   ├── TRACKING.txt
+│   ├── BoT-SORT/                                       # cloned repo — not pushed
+│   ├── TrackEval/                                      # cloned repo — not pushed
+│   └── BOTSORT-OUTPUT/
 │       └── track_results/
-│           ├── MOT17-02-FRCNN.txt
-│           ├── MOT17-04-FRCNN.txt
-│           ├── MOT17-05-FRCNN.txt
-│           ├── MOT17-09-FRCNN.txt
-│           ├── MOT17-10-FRCNN.txt
-│           ├── MOT17-11-FRCNN.txt
-│           └── MOT17-13-FRCNN.txt
-│       └── pedestrian_plot.pdf
-│       └── pedestrian_plot.png
-│   # NOTE: BoT-SORT/ and TrackEval/ are cloned libraries — git-ignored
-│   # Eval summary: BOTSORT-FASTREID/TrackEval/data/trackers/mot_challenge/
-│   #               MOT17-train/BOTSORT_FASTREID/pedestrian_summary.txt
+│           ├── pedestrian_plot.pdf
+│           └── pedestrian_plot.png
 │
-├── KALMAN-YOLO/                        # YOLOv8 + Kalman Filter tracker
-│   ├── yolomot.py                      # Main tracking script
-│   ├── yoloeval.py                     # TrackEval evaluation wrapper
+├── KALMAN-YOLO/                                        # YOLOv8 + Kalman Filter tracker
+│   ├── yolomot.py                                      # Main tracking script
+│   ├── yoloeval.py                                     # TrackEval evaluation wrapper
 │   ├── requirements.txt
-│   ├── MOT17/                          # Partial dataset (only det.txt tracked)
-│   │   └── MOT17-XX-FRCNN/
-│   │       └── det/
-│   │           └── det.txt             # Pre-computed detections (tracked)
-│   │   # img1/, gt/, seqinfo.ini → git-ignored
-│   └── yolokfoutputs/                  # All outputs tracked in Git
+│   ├── TrackEval/                                      # cloned repo — not pushed
+│   └── yolokfoutputs/
+│       ├── TRACKING.txt
 │       └── track_results/
-│           ├── MOT17-02-FRCNN.txt
-│           ├── MOT17-04-FRCNN.txt
-│           ├── MOT17-05-FRCNN.txt
-│           ├── MOT17-09-FRCNN.txt
-│           ├── MOT17-10-FRCNN.txt
-│           ├── MOT17-11-FRCNN.txt
-│           ├── MOT17-13-FRCNN.txt
-│           ├── pedestrian_summary.txt
 │           ├── pedestrian_detailed.csv
 │           ├── pedestrian_plot.pdf
 │           └── pedestrian_plot.png
-│   # NOTE: TrackEval/ is a cloned library — git-ignored
 │
-└── DiffMOT-main/                       # YOLOv8 + Diffusion Model tracker
+└── DiffMOT-main/                                       # YOLOv8 + Diffusion Model tracker
     ├── main.py
     ├── diffmot.py
-    ├── mot_data_process.py
     ├── convert_mot17_to_framewise.py
     ├── createdetfor4.py
     ├── CODEFILE.ipynb
     ├── requirement.txt
-    ├── TRACKING.txt
-    ├── LICENSE
-    ├── README.md
-    ├── configs/
-    │   ├── mot.yaml
-    │   ├── mot17_test.yaml
-    ├── dataset/
-    │   ├── __init__.py
-    │   └── dataset.py
-    ├── datasets/                        # Partial dataset (only det.txt tracked)
-    │   └── MOT17/train/MOT17-XX-FRCNN/
-    │       └── det/
-    │           └── det.txt             # Pre-computed detections (tracked)
-    │   # img1/, gt/, test/, det_framewise/ → git-ignored
-    ├── TrackEval/
-    │   └── scripts/                    # Only scripts folder tracked
-    │       ├── run_mot_challenge.py
-    │       └── (other run_*.py scripts)
-    │   # trackeval/, docs/, tests/, data/ → git-ignored
-    └── outputs/                        # All outputs tracked in Git
-        └── mot17/diffmot/
-            ├── MOT17-02-FRCNN.txt
-            ├── MOT17-04-FRCNN.txt
-            ├── MOT17-05-FRCNN.txt
-            ├── MOT17-09-FRCNN.txt
-            ├── MOT17-10-FRCNN.txt
-            ├── MOT17-11-FRCNN.txt
-            ├── MOT17-13-FRCNN.txt
-            ├── pedestrian_summary.txt
-            ├── pedestrian_detailed.csv
-            ├── pedestrian_plot.pdf
-            ├── pedestrian_plot.png
-            └── TERMINALRESULTS.txt
+    ├── TrackEval/                                      # cloned repo — not pushed
+    └── outputs/
+        └── mot17/
+            └── diffmot/
+                ├── pedestrian_detailed.csv
+                ├── pedestrian_plot.pdf
+                └── pedestrian_plot.png
 ```
 
 ---
@@ -224,7 +185,6 @@ MOT17 Frames + YOLOv8n Pre-computed Detections (det.txt)
 | Evaluation summary | `DiffMOT-main/outputs/mot17/diffmot/pedestrian_summary.txt` |
 | Detailed metrics (CSV) | `DiffMOT-main/outputs/mot17/diffmot/pedestrian_detailed.csv` |
 | Metric plots | `DiffMOT-main/outputs/mot17/diffmot/pedestrian_plot.png` |
-| Terminal eval log | `DiffMOT-main/outputs/mot17/diffmot/TERMINALRESULTS.txt` |
 
 ### BoTSORT + FastReID
 
