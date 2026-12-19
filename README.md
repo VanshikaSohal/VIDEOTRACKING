@@ -1,15 +1,5 @@
 ﻿# VIDEOTRACKING
 
-## Start the UI
-
-From the repository root, run:
-
-```bash
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000` in your browser.
-
 
 ## Projects Overview
 
@@ -296,10 +286,18 @@ This project compares 3 multi-object tracking approaches on MOT17 benchmark (7 F
 All 3 trackers can be evaluated using TrackEval, with outputs stored in `KALMAN-YOLO/yolokfoutputs/track_results/`, `DiffMOT-main/outputs/mot17/diffmot/`, and `BOTSORT-FASTREID/TrackEval/data/trackers/mot_challenge/MOT17-train/BOTSORT_FASTREID/`.
 
 ---
+## Start the UI
 
+From the repository root, run:
+
+```bash
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000` in your browser.
 
 ## Live Link
-
+https://vanshikasohal.github.io/VIDEOTRACKING/
 ---
 
 ## References
