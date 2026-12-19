@@ -115,7 +115,7 @@ function resultsSection() {
         <label for="sequence-tracker">Tracker</label><select class="select" id="sequence-tracker">${trackers.map((t) => `<option>${esc(t)}</option>`).join("")}</select>
       </div>
       <div class="sequence-chart" id="sequence-chart" role="img" aria-label="Per-sequence metric comparison"></div>
-      <div class="chart-legend">${trackers.map((t, i) => `<span style="--swatch:${["#333333", "#777777", "#bbbbbb"][i]}">${esc(t)}</span>`).join("")}</div>
+      <div class="chart-legend">${trackers.map((t, i) => `<span style="--swatch:${["#1f6f6b", "#4b9990", "#91bdb4"][i]}">${esc(t)}</span>`).join("")}</div>
       <div class="tooltip" id="chart-tooltip" role="status"></div>
     </div>`);
 }
