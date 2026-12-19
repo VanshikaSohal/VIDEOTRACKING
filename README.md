@@ -287,18 +287,8 @@ All 3 trackers can be evaluated using TrackEval, with outputs stored in `KALMAN-
 
 ---
 
-## Start the UI
-
-From the repository root, run this command:
-
-```bash
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000` in your browser. You can also open `index.html` directly or use the VS Code Live Server extension.
-
-
-A comparative study of **classical**, **diffusion-based**, and **appearance-based** multi-object tracking on the MOT17 benchmark dataset. The repository contains three complete pipelines: YOLOv8 + Kalman Filter, YOLOv8 + Diffusion Model, and YOLOv8 + BoTSORT with FastReID SBS-S50 ReID backbone (ResNeSt50).
+## Live Link
+https://vanshikasohal.github.io/VIDEOTRACKING/
 
 ---
 
