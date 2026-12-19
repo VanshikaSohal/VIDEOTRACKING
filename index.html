@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#faf9f6">
+    <meta name="description" content="A comparative research report on three multi-object tracking pipelines evaluated on MOT17.">
+    <title>Multi-Object Tracking on MOT17</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="mobile-header">
+      <a href="#overview" class="wordmark">MOT17 <span>/ tracking study</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Sections</button>
+    </header>
+    <aside class="sidebar">
+      <a href="#overview" class="wordmark">MOT17 <span>/ tracking study</span></a>
+      <nav id="site-nav" aria-label="Report sections">
+        <a href="#overview">Overview</a>
+        <a href="#pipelines">Pipelines</a>
+        <a href="#parameters">Parameters</a>
+        <a href="#results">Results</a>
+        <a href="#curves">Curves</a>
+        <a href="#discussion">Discussion</a>
+        <a href="#glossary">Glossary</a>
+        <a href="#repository">Repository</a>
+      </nav>
+    </aside>
+    <main>
+      <div id="report"></div>
+      <footer class="page-footer">MOT17 tracking study</footer>
+    </main>
+    <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image preview">
+      <button class="lightbox-close" type="button" aria-label="Close image preview">Close <span>Esc</span></button>
+      <img alt="">
+      <p></p>
+    </div>
+    <script src="src/data.js"></script>
+    <script src="src/app.js"></script>
+  </body>
+</html>
