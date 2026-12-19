@@ -67,6 +67,7 @@ VIDEOTRACKING/
 
 ### KALMAN-YOLO Pipeline
 
+![Kalman Filter Architecture](public/assets/fig3_kf_pipeline.png.pdf)
 ```
 MOT17 Frames + YOLOv8n Pre-computed Detections (det.txt)
                                           ↓
@@ -82,7 +83,7 @@ MOT17 Frames + YOLOv8n Pre-computed Detections (det.txt)
 
 ### DiffMOT Pipeline
 
-![DiffMOT Architecture](DiffMOT-main/assets/diffmot_git.png)
+![DiffMOT Architecture](public/assets/fig3_diffmot_pipeline.png.pdf)
 
 ```
 MOT17 Frames + YOLOv8n Pre-computed Detections (framewise format)
@@ -100,6 +101,8 @@ MOT17 Frames + YOLOv8n Pre-computed Detections (framewise format)
 
 ### BoTSORT + FastReID Pipeline
 
+
+![BoTSORT+FastReID Architecture](public/assets/fig3_botsort_pipeline.png.pdf)
 ```
 MOT17 Frames + YOLOv8n Pre-computed Detections (det.txt)
                                           ↓
